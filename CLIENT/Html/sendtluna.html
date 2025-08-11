@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/sendtluna.css">
+
+    
+</head>
+<body>
+    <h1>Welcome , here you can send a complaisance</h1>
+    <form method="POST" action="http://localhost:3000/post/tluna" id="tlunaform">
+        <fieldset>
+            <legend>Categories</legend>
+            <label for="categ">
+            <input type="checkbox" name="categ" value="Logistics">
+             Logistics
+            </label>
+            <label for="categ">
+            <input type="checkbox" name="categ" value=" Equipment">
+              Equipment
+            </label>
+            <label for="categ">
+            <input type="checkbox" name="categ" value=" Scheduling">
+              Scheduling
+            </label>
+            <label for="categ">
+            <input type="checkbox" name="categ" value="Leadership">
+             Leadership
+            </label>
+            <label for="categ">
+            <input type="checkbox" name="categ" value=" Mental Health">
+              Mental Health
+            </label>
+            <label for="categ">
+            <input type="checkbox" name="categ" value="other">  
+            other
+            </label>            
+            </fieldset>
+            <h2>Here you can write what u want </h2>
+            <textarea name="" id="" rows="3" cols="30" name="description"></textarea>  
+            <button type="submit" id="btnsubmit" >Send</button>
+    
+    </form>
+</body>
+</html>                         
